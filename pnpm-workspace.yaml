@@ -273,7 +273,7 @@ catalogs:
     # runtime's `storybook: ^10.1.11` peer and keeps one @typescript-eslint copy.
     # The dev-server advisory (<10.2.10) is on `storybook`, not this plugin.
     eslint-plugin-storybook: ^10.1.11
-    storybook: ^10.5.10
+    storybook: ^10.6.2
   typescript:
     tsdown: ^0.22.8
     typescript: 7.0.2
